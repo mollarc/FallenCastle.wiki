@@ -17,4 +17,9 @@ The castle is somewhat impressive, but no anything grand. expect some extravagan
 What is its architectural style? 
 A medieval castle that has fallen somewhat into ruin. expect rubble and holes sporadically around the castle.
 
+WADS Preview:
+<img width="1322" alt="image" src="https://github.com/mollarc/FallenCastle/assets/31247212/e62b9655-8d4a-46a4-adb3-96668cf95a9c">
+
+<img width="1322" alt="image" src="https://github.com/mollarc/FallenCastle/assets/31247212/700d3add-6886-4716-8986-2e2fc982a065">
+
 
