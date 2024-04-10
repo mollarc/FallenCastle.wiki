@@ -7,21 +7,21 @@ Serves as an opening area that will equip the player with some equipment as they
 # Castle Entrance
 
 ## Narrative
-The fortified entrance to the castle, now delegated to keeping the remnants of the village out. Par
+The fortified entrance to the castle, now delegated to keeping the remnants of the village out. Partly degraded due to time
 ## Gameplay
-
+This will be the first encounter with mostly dogs and knights guarding the front. If possible the doors will only open once the enemies are defeated, otherwise a shootable button.
 # Castle Lobby
 
 ## Narrative
-
+The main lobby of the castle where all other rooms connect. some of the ceiling has caved in.
 ## Gameplay
-
-# Torture Room
+This is the main hub of the level where all the other rooms will loop back to. There will be some mostly knights populating the lobby with some scrags.
+# Torture Room/Prison
 
 ## Narrative
-
+The dungeon of the castle with walls labeled with tortured prisoners. Some of the prisoners were sacrificed to something greater by the lord. Beware the foul spirits of the tortured dead
 ## Gameplay
-
+This room will have some knights, but mostly populated with scrags to represent the ghosts of the dead.(Maybe one shambler)
 # Castle Treasury
 
 ## Narrative
