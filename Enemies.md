@@ -22,6 +22,5 @@ A large enemy that stands still, takes lots of hits to kill, does lots of damage
 A somewhat high-health enemy that possesses a melee and ranged attack. Is not a very tough enemy overall and should at least come in pairs for difficult encounters
 ![image](https://github.com/mollarc/FallenCastle/assets/31247212/2351ad75-443a-40e4-8aa1-bdae810e3878)
 
-![image](https://github.com/mollarc/FallenCastle/assets/31247212/078f8a2a-57a5-4a64-adcb-e946d5cea210)
 
 
