@@ -38,3 +38,6 @@ This room will have some knights, but mostly populated with scrags to represent 
 ## Narrative
 
 ## Gameplay
+
+
+<img width="1152" alt="Untitled" src="https://github.com/mollarc/FallenCastle/assets/31247212/41aba6b6-5124-4115-ac94-abf84cd60d29">
