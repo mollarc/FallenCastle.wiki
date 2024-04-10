@@ -25,7 +25,7 @@ This room will have some knights, but mostly populated with scrags to represent 
 # Castle Treasury
 
 ## Narrative
-
+The vault of the castle. Some riches still remain but most have been sacrificed to an outer being
 ## Gameplay
 
 # Barracks
