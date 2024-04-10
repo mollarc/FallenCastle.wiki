@@ -41,3 +41,4 @@ The vault of the castle. Some riches still remain but most have been sacrificed 
 
 
 <img width="1152" alt="Untitled" src="https://github.com/mollarc/FallenCastle/assets/31247212/41aba6b6-5124-4115-ac94-abf84cd60d29">
+<img width="1152" alt="Untitled2" src="https://github.com/mollarc/FallenCastle/assets/31247212/9232dce1-c86f-4806-889b-c4b31f6ae2a2">
