@@ -11,3 +11,5 @@ How tall are ceilings in a basic hallway / room?
 How tall are ceilings in a confined hallway / small room?
 How long is a short hallway / small room?
 How long is a long hallway / big room?
+
+https://youtu.be/y9QaZMGM8UE
